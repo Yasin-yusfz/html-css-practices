@@ -1,0 +1,218 @@
+@media (min-width:476px){
+    .container{
+        width: 52rem;
+    }
+    .Footer{
+        
+    }
+    .Footer__boxes{
+        
+    }
+    .Footer__box{
+        margin-right: 1.5rem;
+    }
+    .Footer__box-left{
+        flex-basis: 100%;
+    }
+    .Footer__box-right{
+        flex-wrap: wrap;
+        flex-basis: 100%;
+        margin-right: 0;
+    }
+    .Footer__box-title{
+    }
+    .Footer__box-text{
+        
+    }
+    .Footer__box-link{
+        
+    }
+    .Footer__apps{
+        
+    }
+    .Footer__apps-title{
+        
+    }
+    .Footer__apps-links{
+        
+    }
+    .Footer__apps-link{
+        
+    }
+    .Footer__copyright{
+        
+    }
+}
+@media (min-width:668px){
+    .container{
+        width: 62rem;
+    }
+}
+@media (min-width:892px){
+    .container{
+        width: 86rem;
+    }
+    .nav__btn{
+        display: none;
+    }
+    .mobile-menu{
+        display: none;
+    }
+    .desktop-menu__list{
+        display: flex;
+    }
+    .header-content__caption{
+        width: 58rem;
+        text-align: center;
+    }
+    .NewsLetter{
+    
+    }
+    .NewsLetter__content{
+        padding: 0 7rem;
+    }
+    .NewsLetter__content-title{
+        max-width: 56rem;
+    }
+    .NewsLetter__content-p{
+        max-width: 70rem;
+    }
+    .Emailbox{
+        width: 100%;
+        margin-top: 3rem;
+    }
+    .Emailbox__input{
+        margin-right: 27rem;
+    }
+
+}
+@media (min-width:1100px){
+    .container{
+        width: 104rem;
+    }
+    .desktop-menu__links{
+        display: flex;
+    }
+    .NewsLetter{
+        flex-direction: row;
+        justify-content: center;
+    }
+    .NewsLetter__content{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: normal;
+        padding: 0;
+        text-align: left;
+    }
+    .NewsLetter__content-title{
+        font-family: var(--secondary-font);
+        font-size: 5rem;
+        margin: 1.5rem 0;
+        color: var(--dark);
+        max-width: 28rem;
+    line-height: 7rem;
+    }
+    .NewsLetter__content-p{
+        font-family: var(--primary-font-med);
+        font-size: 2rem;
+        line-height: 4rem;
+        color: var(--dark);
+        max-width: 38rem;
+    }
+    .Emailbox{
+        background-color: var(--white);
+        width: 45rem;
+        height: 10rem;
+        margin-top: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 2rem;
+    }
+    .Emailbox__input{
+        outline: none;
+        border: none;
+        width: 20rem;
+        height: 5rem;
+        margin-left: 1rem;
+        margin-right: 0;
+    }
+    .Emailbox__button{
+        background-color: var(--orange);
+        outline: none;
+        border: none;
+        padding: 2rem 2rem;
+        border-radius: 2.5rem;
+        margin-left: 8rem;
+    }
+    .Footer{
+
+    }
+    .Footer__boxes{
+        flex-wrap: nowrap;
+    }
+    .Footer__box{
+
+    }
+    .Footer__box-left{
+        flex-basis: 40%;
+    }
+    .Footer__box-right{
+        flex-basis: 100%;
+        flex-wrap: nowrap;
+        flex-basis: 50%;
+    }
+    .Footer__box-title{
+
+    }
+    .Footer__box-text{
+
+    }
+    .Footer__box-link{
+
+    }
+    .Footer__apps{
+
+    }
+    .Footer__apps-title{
+        margin-top: 12rem;
+    }
+    .Footer__apps-links{
+
+    }
+    .Footer__apps-link{
+
+    }
+    .Footer__copyright{
+
+    }
+}
+@media (min-width:1300px){
+    .container{
+        width: 127rem;
+    }
+    .NewsLetter{
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 6.5rem 5rem;
+    }
+    .NewsLetter__content{
+        align-items: normal;
+    }
+    .NewsLetter__content-title{
+        max-width: 50rem;
+        text-align: left;
+    }
+    .NewsLetter__content-p{
+        max-width: 60rem;
+        text-align: left;
+    }
+    .Emailbox{
+        width: 100%;
+        margin-top: 3rem;
+    }
+    .Emailbox__input{
+        margin-right: 18rem;
+    }
+}

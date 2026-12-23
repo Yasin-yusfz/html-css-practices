@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Robboto Regular';
+    src: url(../Fonts/Robboto/Roboto-Regular.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Robboto Medium';
+    src: url(../Fonts/Robboto/Roboto-Medium.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Archivo Black';
+    src: url(../Fonts/Archivo/Archivo-Black.ttf) format('truetype');
+}

@@ -1,0 +1,825 @@
+@import "Normalize.css";
+@import "fonts.css";
+@import "grid.css";
+
+:root{
+    --text-color: #333333;
+    --shadow-color: rgba(19,182,255,0.24);
+    --app-bg-color: #fff;
+    --section-bg-color: #fff;
+    --Primary-color:#0ABEAD;
+}
+
+/*
+
+
+Reset
+
+
+*/
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+
+/*
+
+
+App
+
+
+*/
+
+
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: "Poppins";
+    font-size: 1.6rem;
+    line-height: 1.5rem;
+}
+
+.header{
+    box-shadow: 0 1.6rem 1.4rem rgba(4, 195, 255, 0.1);
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    background-color: var(--app-bg-color);
+    z-index: 80;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 100;
+}
+
+.nav__logo{
+    font-family: "Poppins Black";
+    color: var(--Primary-color);
+    font-size: 9rem;
+    font-weight:1;
+}
+
+.nav__menu{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+}
+
+
+
+.menu__item{
+    margin-left: 3rem;
+}
+
+.menu__link:hover{
+    color: var(--Primary-color);
+}
+
+.menu__link{
+    font-family:  "Poppins Medium";
+    color: inherit;
+    transition: all ease-in 150ms;
+}
+
+.menu__item--acitve{
+    color: var(--Primary-color);
+}
+
+.nav__toggle-icon{
+    display: none;
+    width: 4.5rem;
+    height: 4.5rem;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nav__toggle-icon-line::before{
+    content: "";
+    width: 4.5rem;
+    height: 0.4rem;
+    background-color: var(--Primary-color);
+    position: absolute;
+    top: 1.2rem;
+    border-radius: 2rem;
+    transition: all ease-in 100ms;
+}
+.nav__toggle-icon-line{
+    width: 4.5rem;
+    height: 0.4rem;
+    background-color: var(--Primary-color);
+    position: relative;
+    border-radius: 2rem;
+    transition: all ease-in 50ms;
+}
+.nav__toggle-icon-line::after{
+    content: "";
+    width: 4.5rem;
+    height: 0.4rem;
+    background-color: var(--Primary-color);
+    position: absolute;
+    bottom: 1.2rem;
+    border-radius: 2rem;
+    transition: all ease-in 100ms;
+}
+
+.nav__toggle-icon--open .nav__toggle-icon-line::before{
+    transform: rotate(45deg);
+    top: 0;
+}
+.nav__toggle-icon--open .nav__toggle-icon-line{
+    background-color: transparent;
+}
+.nav__toggle-icon--open .nav__toggle-icon-line::after{
+    transform: rotate(-45deg);
+    bottom: 0;
+}
+
+/*==================================
+
+Helper class
+
+====================================*/
+
+.skew__reset{
+    transform: skewY(6deg);
+}
+
+
+/* =====================
+
+HOME
+
+========================*/
+
+.main{
+    margin-top: 20rem;
+}
+.home{
+}
+.home__content{
+    margin-top: 10rem;
+}
+.home__username{
+    font-family: "Poppins SemiBold";
+    color: var(--Primary-color);
+    margin-bottom: 2.8rem;
+}
+.home__username span{
+    color: #F57F17;
+}
+.home__userjob{
+    font-family: "Poppins Bold";
+    color: var(--Primary-color);
+    margin-bottom: 4.1rem;
+    font-size: 5rem;
+}
+.Home__text{
+    color: var(--text-color);
+    font-family: "Poppins";
+    margin-bottom: 3.3rem;
+    opacity: 0.7;
+}
+.Home__links{
+    display: flex;
+    gap: 2rem;
+}
+.Home__links > :first-child{
+   background-color: var(--Primary-color);
+}
+.Home__link{
+    padding: 2.5rem 0;
+    border-radius: 10rem;
+    background-color: #F57F17;
+    font-family: "Poppins SemiBold";
+    width: 20rem;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: lighter;
+    color: #fff;
+}
+.Home__photo{
+    width: 40rem;
+    height: 30rem;
+    background-image: url(../images/header-avatar.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50rem;
+    padding: 10rem;
+    box-shadow: 0 0 5rem rgba(4, 195, 255, 0.3);
+    margin-top: 5rem;
+    margin-left: 17rem;
+    border: 2rem solid #fff;
+}
+.Home__svg{
+    transform: translate(-10rem,-5rem);
+}
+
+/* =======================================
+
+About Us
+
+============================================*/
+
+.about-us{
+}
+.section-head{
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 8rem;
+    margin-top: 8rem;
+}
+.section-head__title{
+    font-family: "Poppins Bold";
+    color: var(--Primary-color);
+    font-size: 3.9rem;
+    margin: 0;
+    margin-bottom: 3.5rem;
+}
+.section-head__text{
+    font-family:  "Poppins";
+    color: var(--text-color);
+    margin-bottom: 2.7rem;
+}
+.section-head__line{
+    width: 23rem;
+    height: .3rem;
+    margin-bottom: 2rem;
+    background-color: var(--Primary-color);
+    margin: 0 auto;
+    display: block;
+    border-radius: 2.5rem;
+    position: relative;
+}
+.section-head__line::after{
+    content: "";
+    width: 5rem;
+    height: 0.8rem;
+    background-color: var(--Primary-color);
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin:auto;
+    top: 0;
+    bottom: 0;
+    border-radius: 2rem;
+}
+.about-wrapper{
+    box-shadow: 0 0 5rem rgba(4, 195, 255, 0.3);
+}
+.about-cover{
+    
+}
+.about-cover__img{
+    width: 100%;
+    height: 100%;
+}
+.about-content{
+    background-color: #fff;
+    padding: 3rem 5rem;
+}
+.about-content__title{
+    font-family:  "Poppins SemiBold";
+    color: var(--text-color);
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+    margin-top: 0;
+}
+.about-content__description{
+    font-family:  "Poppins";
+    color: var(--text-color);
+    line-height: 2.8rem;
+}
+.about-list__title{
+    font-family:  "Poppins SemiBold";
+    color: var(--Primary-color);
+    font-size: 1.8rem;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+}
+.about-list{
+    margin-left: 4rem;
+}
+.about-list__item{
+    position: relative;
+    padding-left: 2rem;
+    padding: 1rem 0;
+    font-family: "poppins";
+    color: var(--text-color);
+}
+
+.about-list__item::before{
+    content: "";
+    position: absolute;
+    left: -4rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2rem;
+    height: 2rem;
+    background-color: #F57F17;
+    border-radius: 50%;
+}
+
+
+.about__links{
+    display: flex;
+    gap: 2rem;
+    margin-top: 2.5rem;
+
+}
+.about__links>:first-child{
+    background-color: var(--Primary-color);
+}
+.about__link{
+    padding: 2.5rem 0;
+    border-radius: 10rem;
+    background-color: #F57F17;
+    font-family: "Poppins SemiBold";
+    width: 20rem;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: lighter;
+    color: #fff;
+}
+
+/*===============================
+
+Services
+
+==================================*/
+
+.Services{
+    margin-top: 18rem;
+}
+.services{
+    gap: 3rem;
+}
+.service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 7rem 2.5rem;
+    text-align: center;
+    color: #fff;
+    flex-basis: 31%;
+}
+.svg__wrapper{
+
+}
+.service__svg{
+
+}
+.service__title{
+    font-family: "Poppins Bold";
+    font-size: 2.4rem;
+}
+.service__caption{
+    font-family: "Poppins";
+    font-size: 1.6rem;
+    line-height: 3rem;
+}
+
+/*=====================================
+
+Resume
+
+=======================================*/
+
+.Resume{
+    background-color: var(--section-bg-color);
+    box-shadow: 0 0 5rem rgba(4, 195, 255, 0.3);
+    padding: 5rem 0;    
+    margin-top: 18rem;
+    transform: skewY(-6deg);
+}
+.Resume__list-wrapper::before{
+    
+}
+.Resume__list{
+    background-color: var(--app-bg-color);
+    height: 100%;
+    position: relative;
+    box-shadow: 0 0 5rem rgba(96, 233, 255, 0.27);
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 0;
+    margin: 0;
+    margin-right: 3rem;
+}
+.Resume__list::before{
+    content: "";
+    width: 4rem;
+    background-color: var(--Primary-color);
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+}
+.Resume__list-item{
+    z-index: 15;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 1rem 0;
+    position: relative;
+    font-family: "Poppins SemiBold";
+    color: var(--text-color);
+    cursor: pointer;
+    transition: all 200ms ease-in-out;
+}
+.Resume__list-item::before{
+    content: "";
+    width: 5rem;
+    background-color: var(--Primary-color);
+    border-radius: 3rem;
+    position: absolute;
+    left: 0.3rem;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+    height: 100%;
+    max-width: 30rem;
+    transition: all 200ms ease-in-out;
+}
+.Resume__list-item--active{
+    color: #fff;
+}
+.Resume__list-item--active::before{
+    width: 100%;
+}
+.Resume__list-item-svg{
+    width: 2rem;
+    margin-left: 1rem;
+}
+.Resume__list-item-title{
+    margin-left: 3rem;
+}
+.Resume-content{
+    border-left: 0.2rem solid var(--Primary-color);
+    padding: 2rem 3rem;
+    opacity: 0;
+    display: none;
+    min-height: 35rem;
+}
+.Resume-content--show{
+    display: block;
+    opacity: 1;
+}
+.Resume__item{
+    margin-bottom: 3.5rem;
+}
+.Resume-content >:last-child{
+    margin-bottom: 0;
+}
+.Resume__item-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Resume__item-title::before{
+    content: "";
+    width: 2rem;
+    height: 2rem;
+    background-color: var(--Primary-color);
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -4rem;
+    margin: auto;
+    border-radius:50rem ;
+}
+.Resume__item-title{
+    font-family: "Poppins SemiBold";
+    color: #FF5823;
+    font-size: 2rem;
+    margin: 0rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+.Resume__item-date{
+    font-family: "Poppins";
+    background-color: #F57F17;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 0 5rem rgba(245, 127, 23, .24);
+}
+.Resume__item-caption{
+    color: var(--text-color);
+    font-family: "Poppins";
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+    margin: 0;
+}
+
+/*=====================================
+
+Portfolio
+=======================================*/
+
+
+.Portfolio{
+    margin-top: 18rem;
+}
+.Portfolio-list{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4.5rem;
+    flex-wrap: wrap;
+}
+.Portfolio-list__item{
+    font-family: "Poppins";
+    font-size: 1.6rem;
+    color: var(--text-color);
+    padding: 1.5rem 4rem;
+    border-radius: 3rem;
+    cursor: pointer;
+}
+.Portfolio-list__item--active{
+    color: #fff;
+    background-color: var(--Primary-color);
+}
+.Portfolio-content{
+    opacity: 0;
+    height: 0;
+    transition: all ease-in-out 200ms;
+}
+.Portfolio-content--show{
+    opacity: 1;
+    height: auto;
+}
+.Portfolio-content__img{
+
+}
+
+.swiper {
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  
+  .swiper-slide {
+    background-position: center;
+    background-size: cover;
+    width: 300px; /* یا هر عرضی که مد نظرته */
+    height: auto;
+  }
+  
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    border-radius: 15px; /* برای اینکه لبه‌ها مثل دکمه‌هات گرد بشه */
+  }
+/* تنظیمات کلی ظرف دکمه‌ها برای فاصله گرفتن از اسلایدر */
+.swiper-pagination {
+    position: relative !important;
+    bottom: 0 !important;
+    margin-top: 30px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* فاصله بین دایره‌ها */
+}
+
+/* استایل دایره‌های معمولی (توخالی) */
+.swiper-pagination-bullet {
+    width: 18px !important;
+    height: 18px !important;
+    background-color: transparent !important; /* داخلش خالی باشد */
+    border: 0.3rem solid #ccc !important; /* خط دور خاکستری */
+    opacity: 1 !important;
+    margin: 0 !important;
+    transition: all 0.3s ease;
+}
+
+/* استایل دایره فعال (رنگی) */
+.swiper-pagination-bullet-active {
+    background-color: transparent !important; /* یا اگر می‌خواهی پر باشد رنگ بده */
+    border: 0.3rem solid var(--Primary-color) !important; /* خط دور رنگی (سبز آبی) */
+    position: relative;
+}
+
+/* ایجاد اون نقطه کوچک داخل دایره فعال (اگر در عکس دقت کنی یک نقطه وسطش هست) */
+.swiper-pagination-bullet-active::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+/*=====================================
+
+pricing
+
+=======================================*/
+
+.pricing{
+    margin-top: 18rem;
+    margin-bottom: 18rem;
+    background-color: var(--section-bg-color);
+    box-shadow: 0 0 5rem rgba(4, 195, 255, 0.3);
+    padding: 5rem 0;
+    margin-top: 18rem;
+    transform: skewY(-6deg);
+}
+.pricing__boxes{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pricing__box{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-basis:30%;
+    width: 100%;
+    box-shadow: 0 0 5rem rgba(96, 233, 255, 0.27);
+}
+.box__head{
+    background-color: #FF6331;
+    color: #fff;
+    text-align: center;
+    padding: 5rem 0;
+    width: 100%;
+}
+.box__head-title{
+    font-family: "Poppins SemiBold";
+    font-size: 3.6rem;
+    margin: 0;
+    margin-bottom: 2.5rem;
+}
+.box__head-price{
+    font-family: "Poppins SemiBold";
+    margin: 0;
+    margin-bottom: 1.4rem;
+}
+.box__head-caption{
+    font-family: "Poppins";
+    margin: 0;
+}
+.pricing__list{
+    text-align: left;
+    margin-top: 6rem;
+}
+.pricing__list-item{
+    font-family: "Poppins";
+    color: var(--text-color);
+    margin-bottom: 3rem;
+    list-style-type: "✓ ";
+    padding-left: 1rem;
+}
+.pricing__button{
+    color: #fff;
+    background-color: #F57F17;
+    padding: 2.5rem 0;
+    border-radius: 10rem;
+    font-family: "Poppins SemiBold";
+    width: 20rem;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: lighter;
+    color: #fff;
+    margin-bottom: 3rem;
+}
+
+/*=====================================
+
+Contact Us
+
+=======================================*/
+
+.contact-us{
+}
+.contact-wrapper{
+    background-image: url(../images/map.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+}
+.contact-container{
+    display: flex;
+    justify-content: flex-end;
+}
+.form-wrapper{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--app-bg-color);
+    width: 45rem;
+    box-shadow: 0 0 5rem rgba(4, 195, 255, 0.3);
+    margin-left: auto;
+    padding: 5rem 2.5rem 3rem 2.5rem;
+}
+.form-title{
+    color: var(--Primary-color);
+    font-family: "Poppins Bold";
+    font-size: 3.2rem;
+    margin: 0;
+    margin-bottom: 2rem;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form__input{
+    border: none;
+    outline: none;
+    box-shadow: 0 0 7rem rgba(96, 233, 255, 0.3);
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+}
+.form-text-area{
+    height: 20rem;
+    padding: 1rem 2rem;
+    border: none;
+    outline: none;
+    box-shadow: 0 0 7rem rgba(96, 233, 255, 0.3);
+    resize: none;
+    border-radius: 1rem;
+}
+.form-submit{
+margin-top: 1rem;
+border: none;
+background-color: var(--Primary-color);
+color: #fff;
+border-radius: 2rem;
+padding: 1rem 0;
+}
+
+/*=====================================
+
+Footer
+
+=======================================*/
+
+.footer{
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+.footer-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-text{
+    color: var(--text-color);
+    font-family: "Poppins SemiBold";
+}
+.footer-icons{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.icon-wrapper{
+    border-radius: 50rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    cursor: pointer;
+}
+.facebook-wrapper{
+    background-color: #0ABEAD;
+   
+}
+.behance-wrapper{
+    background-color: #333333;
+}
+.dribble-wrapper{
+    background-color: #333333;
+}
+.pintrest-wrapper{
+    background-color: #333333;
+}
+.skype-wrapper{
+    background-color: black;
+}
